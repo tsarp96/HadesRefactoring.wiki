@@ -1,2 +1,1 @@
-[Welcome to the HadesRefactoring wiki!
-](https://enterprisecraftsmanship.com/posts/entity-base-class/)
+https://enterprisecraftsmanship.com/posts/entity-base-class/
